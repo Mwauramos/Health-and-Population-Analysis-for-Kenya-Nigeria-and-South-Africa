@@ -10,9 +10,9 @@ except (OSError, ValueError, KeyError):
     st.error("The World Bank snapshot is missing or invalid. Comparisons are paused.")
     st.stop()
 
-st.caption("AFRICA   /   HEALTH SYSTEMS                                       •   2010–2024")
+st.caption("AFRICA  ·  WORLD BANK  ·  2010–2024")
 st.title("Compare health systems")
-st.write("Explore spending, population health and service capacity in Kenya, Nigeria and South Africa.")
+st.write("Compare Kenya, Nigeria and South Africa. Open the sidebar to change the indicator, countries or years.")
 with st.sidebar:
     st.subheader("Compare")
     group = st.radio("Topic",["Financing","Outcomes","Capacity","Disease indicators","Population & economy"])

@@ -1,2 +1,15 @@
 [theme]
-primaryColor = "#138579"
+baseRadius = "medium"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#086958"
+textColor = "#16352F"
+backgroundColor = "#F5FBF8"
+secondaryBackgroundColor = "#E0F2EB"
+
+[theme.dark]
+primaryColor = "#65D8B5"
+textColor = "#E0F7EF"
+backgroundColor = "#102421"
+secondaryBackgroundColor = "#1A3731"
